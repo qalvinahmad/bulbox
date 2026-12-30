@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Bulbox icon"></p>
 <h1 align="center">Bulbox</h1>
 <p align="center">Landing page for a catering and snack box business.</p>
 
